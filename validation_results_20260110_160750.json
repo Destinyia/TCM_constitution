@@ -1,0 +1,30 @@
+{
+  "timestamp": "20260110_160750",
+  "n_samples": 50,
+  "n_iterations": 10,
+  "analysis": {
+    "n_samples": 50,
+    "greedy": {
+      "avg_final_entropy": 0.617338615230539,
+      "std_final_entropy": 0.2862267309283958,
+      "avg_total_reduction": 0.7346658891511817,
+      "std_total_reduction": 0.2678141410287245,
+      "avg_prediction_error": 0.0012283683456689287,
+      "median_prediction_error": 0.0
+    },
+    "random": {
+      "avg_final_entropy": 1.1882601517434725,
+      "std_final_entropy": 0.18124036830904233,
+      "avg_total_reduction": 0.16374435263824796,
+      "std_total_reduction": 0.14858653770777003
+    },
+    "comparison": {
+      "gain_ratio": 4.486663981470198,
+      "greedy_better_count": 50,
+      "improvement_percentage": 348.6663981470198
+    }
+  },
+  "sample_results": {
+    "greedy": [
+      {
+        "sample_idx": 

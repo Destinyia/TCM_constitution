@@ -1,0 +1,38 @@
+# Environment
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training artifacts
+runs/
+logs/
+*.pth
+*.pt
+*.ckpt
+*.tfevents
+*.tfevents.*
+*.h5
+
+# Archives / large binaries
+*.rar
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# Local datasets / splits
+datasets/*.csv
+datasets/*.xlsx
+split_datasets/
+split_results/
+
+# Editor / OS
+.DS_Store
+.vscode/

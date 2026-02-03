@@ -1,0 +1,212 @@
+======================================================================
+体质60题九万.csv 完整表头
+======================================================================
+1. Q25
+2. Q30
+3. Q34
+4. Q23
+5. Q24
+6. Q31
+7. Q32
+8. Q38
+9. Q20
+10. Q57
+11. Q46
+12. Q35
+13. Q44
+14. Q16
+15. Q29
+16. Q42
+17. Q51
+18. Q58
+19. Q28
+20. Q15
+21. Q50
+22. Q13
+23. Q49
+24. Q36
+25. Q40
+26. Q37
+27. Q27
+28. Q43
+29. Q45
+30. Q33
+31. Q41
+32. Q59
+33. Q48
+34. Q39
+35. Q56
+36. Q60
+37. Q47
+38. Q14
+39. Q8
+40. Q10
+41. Q9
+42. Q11
+43. Q12
+44. Q22
+45. Q17
+46. Q18
+47. Q21
+48. Q19
+49. Q52
+50. Q55
+51. Q7
+52. Q4
+53. Q26
+54. Q6
+55. Q2
+56. Q5
+57. Q3
+58. Q1
+59. Q53
+60. Q54
+61. 平和
+62. 气虚
+63. 气郁
+64. 湿热
+65. 痰湿
+66. 特禀
+67. 血瘀
+68. 阳虚
+69. 阴虚
+
+======================================================================
+体质.csv 完整表头
+======================================================================
+1. Unnamed: 0
+2. 您的性别：
+3. 您感到手脚心发热吗？
+4. 您感觉身体脸上发热吗？
+5. 您皮肤或口唇干吗？
+6. 您口唇的颜色比一般人红吗？
+7. 您容易便秘或大便干燥吗？
+8. 您面部两颧潮红或偏红吗？
+9. 您感到眼睛干涩吗？
+10. 您感到口干咽燥总想喝水吗？
+11. 您手脚发凉吗？
+12. 您胃部、背部或者腰膝怕冷吗？
+13. 您感到怕冷，衣服比别人穿得多吗？
+14. 您比一般人耐受不了寒冷（冬天的寒冷、夏天的冷空调，电风扇）吗？
+15. 您比别人容易患感冒吗？
+16. 您吃（喝）凉东西会感到不舒服或怕吃（喝）凉东西吗？
+17. 您受凉或吃（喝）凉的食物后，容易腹泻吗？
+18. 您容易疲乏吗？
+19. 您容易气短（呼吸短促，不接上气）吗？
+20. 您容易心慌吗？
+21. 您容易头晕或站起时眩晕吗？
+22. 您比别人容易患感冒吗？.1
+23. 您喜欢安静，懒得说话吗？
+24. 您说话声音低弱无力吗？
+25. 您活动量稍大就容易出虚汗吗？
+26. 您感到胸闷或腹部胀满吗？
+27. 您感到身体沉重不轻松或不爽快吗？
+28. 您腹部肥满松软吗？
+29. 您有额部油脂分泌多的现象吗？
+30. 您上眼睑比别人肿（上眼睑有轻微隆起的现象）吗？
+31. 您嘴里有黏黏的感觉吗？
+32. 您平时痰多，特别是咽喉部总感觉有痰堵着吗？
+33. 您舌苔厚腻或有舌苔厚厚的感觉吗？
+34. 您面部或鼻部有油腻感或者油亮发光吗？
+35. 您容易生痤疮或疮疥吗？
+36. 您感到口苦或者嘴里有异味吗？
+37. 您大便粘滞不爽、有解不尽的感觉吗？
+38. 您小便时尿道有发热感、尿色浓（深）吗？
+39. 您带下色黄（白带颜色发黄）吗？
+40. 您的阴囊部位潮湿吗？
+41. 您的皮肤在不知不觉中会出现青紫瘀斑（皮下出血）吗？
+42. 您两颧部有细微红丝吗？
+43. 您身体上有哪里疼痛吗？
+44. 您面色晦暗或容易出现褐斑吗？
+45. 您容易有黑眼圈吗？
+46. 您容易忘事（健忘）吗？
+47. 您口唇颜色偏暗吗？
+48. 您没有感冒时也会打喷嚏吗？
+49. 您没有感冒时也会鼻塞、流鼻涕吗？
+50. 您有因季节变化、温度变化或异味等原因而咳嗽的现象吗？
+51. 您容易过敏吗（对药物、食物、气味、花粉、或在季节交替、气候变化时）？
+52. 您的皮肤容易起荨麻疹（风团、风疹块、风疙瘩）吗？
+53. 您的皮肤因为过敏出现过紫癜（紫红色瘀点）吗？
+54. 您的皮肤一抓就红，并出现抓痕吗？
+55. 您感到闷闷不乐、情绪低沉吗？
+56. 您容易精神紧张、焦虑不安吗？
+57. 您多愁善感、感情脆弱吗？
+58. 您容易感到害怕或者受到惊吓吗？
+59. 您胁肋部或乳房胀痛吗？
+60. 您无缘无故叹气吗？
+61. 您咽喉部有异物感，且吐之不出，咽之不下吗？
+62. 您精力充沛吗？
+63. 您容易疲乏么？
+64. 您说话声音低弱无力吗？.1
+65. 您感到闷闷不乐、情绪低沉吗？.1
+66. 您比一般人耐不了寒冷（冬天的寒冷、夏天的冷空调、电扇）吗？
+67. 您能适应外界自然和社会环境的变化吗？
+68. 您容易失眠吗？
+69. 您容易忘事（健忘）吗？ 
+70. 您的年龄：
+71. 总分
+
+======================================================================
+体质60题九万序号.csv 内容
+======================================================================
+    原序号                                                                                                            Unnamed: 1
+0     1                                                                                                   Were you energetic?
+1     2                                                                                             Did you get tired easily?
+2     3                                                                               Did you experience shortness of breath?
+3     4                                                                                             Did you get palpitations?
+4     5                                                                             Did you get dizzy easily or become dizzy 
+5     6                                                                        Did you prefer quietness and not like to talk?
+6     7                                                                                     Was your voice weak when talking?
+7     8                                                                            Did you feel in low spirits and depressed?
+8     9                                                                              Did you easily feel anxious and worried?
+9    10                                                       Did you feel overly sensitive, vulnerable or emotionally upset?
+10   11                                                                                 Were you easily scared or frightened?
+11   12                                                              Did you experience distention in the underarm or breast?
+12   13                                                                           Did you feel chest or abdominal stuffiness?
+13   14                                                                                          Did you sigh without reason?
+14   15                                                                                Did your body feel heavy or lethargic?
+15   16                                                                                 Did the palms of your hands or soles 
+16   17                                                                           Did your hands or feet feel cold or clammy?
+17   18                                                                            Did you feel cold easily in your abdomen, 
+18   19                                                                        Were you sensitive to cold and tended to wear 
+19   20                                                                                      Did your body and face feel hot?
+20   21                                                                             Did you feel more vulnerable to the cold 
+21   22                                                                          Did you catch colds more easily than others?
+22   23                                                                     Did you sneeze even when you did not have a cold?
+23   24                                                Did you have a runny or stuffy nose even when you did not have a cold?
+24   25                                       Did you cough due to seasonal changes, temperature changes or unpleasant odors?
+25   26                                                                              Did you sweat easily when your physical 
+26   27                                                                                         Did you forget things easily?
+27   28                                                              Did you have an excessively oily forehead and/or T-zone?
+28   29                                                                               Were your lips redder than in the past?
+29   30  Did you have allergies? (e.g., medicine, food, odors, pollen, pet dander or during seasonal or weather change, etc.)
+30   31                                                                                   Did you get hives/urticaria easily?
+31   32                                               Did your skin have purpura (purple spots, ecchymosis) due to allergies?
+32   33                                                                           Did black or purple bruises appear on your 
+33   34                                                         Did your skin turn red and show traces when you scratched it?
+34   35                                                                                       Did your skin or lips feel dry?
+35   36                                                                        Did you have visible capillary (thread) veins 
+36   37                                                                             Did you feel pain somewhere in your body?
+37   38                                                                                       Did you experience hot flashes?
+38   39                                                                                      Did your nose or your face feel 
+39   40                                                                                Did you have a dark face or get brown 
+40   41                                                                                     Did you get acne or sores easily?
+41   42                                                                                   Did you have upper eyelid swelling?
+42   43                                                                       Did you get dark circles under the eyes easily?
+43   44                                                                        Did your eyes feel dry and you used eye drops?
+44   45                                                                           Were your lips darker, more blue or purple 
+45   46                                                                   Did you often feel parched and need to drink water?
+46   47                    Did your throat feel strange (i.e., as if something was stuck or there was a lump in your throat)?
+47   48                                                                                Did you have a bitter or strange taste
+48   49                                                                                           Did your mouth feel sticky?
+49   50                                                                                              Was your abdomen flabby?
+50   51                                                       Did you have an abundance of phlegm, especially in your throat?
+51   52                                                                         Did you feel uncomfortable when you drank or 
+52   53                                                                        Could you adapt yourself to external natural  
+53   54                                                                                   Did you easily experience insomnia?
+54   55                                                                                Did you easily contract diarrhea when 
+55   56                                                                           Did you pass sticky stools and/or feel that
+56   57                                                                                    Did you get constipated easily or 
+57   58                                                                                 Did your tongue have a thick coating?
+58   59                                                                            Did your urethral canal feel hot when you 
+59   60                                                                                  Was your vaginal discharge yellowish

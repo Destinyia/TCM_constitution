@@ -1,0 +1,20 @@
+Predictive Big Data Analytics using the UK Biobank Data
+使用参数和非参数测试，我们确定了促成聚类分离的前20个最显著的特征。我们的方法生成决策规则，通过联合表示和建模重要的临床和人口变量以及衍生的显著神经影像学特征，来预测抑郁症或其他精神疾病的存在和进展。我们报告了得出的计算表型的一致性和可靠性措施，以及导致无监督聚类的最显著的成像生物标志物。该临床决策支持系统识别并全面利用最关键的生物标志物来预测心理健康，例如抑郁症。
+https://www.nature.com/articles/s41598-019-41634-y
+
+Applications of association rule mining in health informatics: a survey
+通过对2005年至2014年关联规则挖掘在健康信息学中的应用文献的批判性分析，我们发现Apriori算法仍然是一种广泛使用的频繁项集生成技术
+https://link.springer.com/article/10.1007/s10462-016-9483-9
+
+A Survey on Association Rule Mining for Enterprise Architecture Model Discovery
+本文介绍了一篇文献综述，以确定适合EA挖掘的最新和被引用最多的ARM算法和技术，这些算法和技术侧重于从应用系统和服务中的现有数据自动创建EA模型。它系统地识别并将14种候选算法映射到四类对EA挖掘有用的算法中:(i)通用频繁模式挖掘，(ii)高效用模式挖掘，(iii)并行模式挖掘和(iv)分布模式挖掘。在此基础上，讨论了一些可能性，并给出了一个用原型假设ARM应用于EA挖掘的例子。
+https://link.springer.com/article/10.1007/s12599-023-00844-5
+
+Cardiovascular disease risk prediction using automated machine learning: A prospective study of 423,604 UK Biobank participants
+与传统方法相比，基于最先进的自动化机器学习框架(AutoPrognosis)的机器学习技术是否可以改善心血管疾病风险预测;(2)考虑非传统变量是否可以提高心血管疾病风险预测的准确性。
+https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0213653
+
+Prognostic Modeling in Healthcare with Automated Machine Learning
+为了应对这些挑战并帮助医疗保健专业人员，我们提出了一个机器学习框架AutoPrognosis 2.0，用于开发诊断和预后模型。AutoPrognosis 利用最先进的自动化机器学习技术来开发优化的机器学习管道，结合模型解释能力工具，并能够部署临床演示，而无需重新获取重要的技术专业知识。我们的框架消除了目前阻碍临床应用的机器学习预测建模的主要技术障碍。为了演示AutoPrognosis 2.0，我们提供了一个示例性应用程序，其中我们使用英国生物银行(UK Biobank)对502,467人进行了前瞻性研究，构建了糖尿病的预后风险评分。
+https://arxiv.org/pdf/2210.12090v1.pdf
+https://github.com/vanderschaarlab/autoprognosis

@@ -1,0 +1,6 @@
+{
+  "total_samples": 7024,
+  "n_splits": 10,
+  "samples_per_split": 702,
+  "output_dir": "./split_datasets"
+}
